@@ -138,7 +138,7 @@ This means your GPU/firmware actively blocks the Android-x86 kernel. In that cas
 
 | Option | Description |
 |---|---|
-| **Virtual machine** | Install [VirtualBox](https://www.virtualbox.org) or [VMware Workstation Player](https://www.vmware.com/products/workstation-player.html) on Windows and run Bliss OS inside a VM. Full graphics acceleration via VESA/VMSvga — no hardware conflict. |
+| **Virtual machine** | Install [VirtualBox](https://www.virtualbox.org) or [VMware Workstation Player](https://www.vmware.com/products/workstation-player.html) on Windows and run Bliss OS inside a VM. Full graphics acceleration via VESA/VMSVGA — no hardware conflict. |
 | **WSA (Windows Subsystem for Android)** | Available on Windows 11. Run Android apps natively without dual-boot. |
 | **NoxPlayer / LDPlayer** | Android emulators for Windows — easy setup, good game/app compatibility. |
 
@@ -149,7 +149,7 @@ This means your GPU/firmware actively blocks the Android-x86 kernel. In that cas
 - [ ] BIOS: Secure Boot **OFF**, SATA **AHCI**, Mode **UEFI only**
 - [ ] Phoenix OS boot entry removed from Windows BCD
 - [ ] Phoenix OS partition deleted / unallocated
-- [ ] New OS ISO verified (SHA256 hash matches official site)
+- [ ] New OS ISO verified (SHA256 hash matches official site — on Windows: `certutil -hashfile <file.iso> SHA256`; on Linux: `sha256sum <file.iso>`)
 - [ ] USB created with Rufus using GPT + UEFI
 - [ ] Installed with ext4 + GRUB2
 - [ ] Tested first boot with `nomodeset`
