@@ -1,6 +1,6 @@
 # Phoenix OS Black Screen / Boot Hang — Fix Guide
 
-This guide covers the most reliable steps to resolve a **black screen or boot hang** after installing Phoenix OS (common symptom: stuck with cursor `_` and text like *"waiting a command list"*).
+This guide covers the most reliable steps to resolve a **black screen or boot hang** after installing Phoenix OS (common symptom: stuck with cursor `_` and text like *"waiting for a command list"*).
 
 ---
 
@@ -103,6 +103,6 @@ If all boxes are checked and still failing, the hardware (GPU/firmware) is likel
 
 ## Troubleshooting Notes
 
-- The blinking cursor with **"waiting a command list"** is a kernel/init stage hang — it is **not** a password or lock screen.
+- The blinking cursor with **"waiting for a command list"** is a kernel/init stage hang — it is **not** a password or lock screen.
 - Phoenix OS is based on older Android-x86 kernels that lack drivers for many newer Intel and NVIDIA graphics chips.
 - On machines with **NVIDIA Optimus** (dual GPU), the discrete GPU often causes boot hangs; `nomodeset` is mandatory until proprietary drivers are configured.
